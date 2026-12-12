@@ -1,0 +1,1861 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Okno Zmiana zbiorcza parametrów w KbRS: wejścia, obiekty i parametry, zakres, działanie, podgląd, Zastosuj i Cofnij ostatnią zmianę.">
+      
+      
+        <meta name="author" content="Krzysztof Kalinowski">
+      
+      
+        <link rel="canonical" href="https://kbrs.pl/dokumentacja/dane/zmiana-zbiorcza/">
+      
+      
+        <link rel="prev" href="../zlecenia/">
+      
+      
+        <link rel="next" href="../kryteria/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/kbrs-ikona.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Zmiana zbiorcza parametrów - Dokumentacja KbRS</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/kbrs.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zmiana-zbiorcza-parametrow" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="https://kbrs.pl/" title="Dokumentacja KbRS" class="md-header__button md-logo" aria-label="Dokumentacja KbRS" data-md-component="logo">
+      
+  <img src="../../assets/kbrs-ikona.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Dokumentacja KbRS
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zmiana zbiorcza parametrów
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../pierwsze-kroki/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Pierwsze kroki
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../przyklady/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Przykłady
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../instalacja/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Podręcznik
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../co-nowego/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Co nowego
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://kbrs.pl/pobierz/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Pobierz
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://kbrs.pl/kontakt/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Kontakt
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://kbrs.pl/" title="Dokumentacja KbRS" class="md-nav__button md-logo" aria-label="Dokumentacja KbRS" data-md-component="logo">
+      
+  <img src="../../assets/kbrs-ikona.svg" alt="logo">
+
+    </a>
+    Dokumentacja KbRS
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pierwsze-kroki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pierwsze kroki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../przyklady/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Przykłady
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Podręcznik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Podręcznik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../instalacja/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalacja
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dane wejściowe
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dane wejściowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../okna-i-nawigator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Okna i nawigator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../objasnienia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objaśnienia i pomoc w oknach
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kalendarze/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kalendarze czasu pracy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stanowiska/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanowiska
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pracownicy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pracownicy i zasoby dodatkowe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../przerwy-zasobow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Przerwy i nadgodziny zasobów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../procesy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Procesy i struktury procesów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operacje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operacje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zlecenia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zlecenia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zmiana zbiorcza parametrów
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zmiana zbiorcza parametrów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#jak-otworzyc-okno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jak otworzyć okno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obiekt-i-parametry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Obiekt i parametry
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zakres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zakres
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dziaanie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Działanie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#podglad-zastosuj-cofnij" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Podgląd, Zastosuj, Cofnij
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dawne-pozycje-menu-podrecznego" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dawne pozycje menu podręcznego
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kryteria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kryteria oceny
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../harmonogramowanie/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harmonogramowanie
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_3" id="__nav_4_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Harmonogramowanie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../harmonogramowanie/generowanie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generowanie harmonogramów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../harmonogramowanie/kolejki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguły dyspozytorskie (kolejki)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wyniki
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Wyniki
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../wyniki/gantt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wykres Gantta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../wyniki/wskazniki-i-raporty/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wskaźniki, ocena i raporty
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pliki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pliki modelu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lekin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lekin — wymiana danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../wymiana-xlsx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wymiana modelu przez XLSX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slownik/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Słownik pojęć
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../problemy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rozwiązywanie problemów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../co-nowego/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Co nowego
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://kbrs.pl/pobierz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pobierz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://kbrs.pl/kontakt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kontakt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#jak-otworzyc-okno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jak otworzyć okno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obiekt-i-parametry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Obiekt i parametry
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zakres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zakres
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dziaanie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Działanie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#podglad-zastosuj-cofnij" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Podgląd, Zastosuj, Cofnij
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dawne-pozycje-menu-podrecznego" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dawne pozycje menu podręcznego
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="zmiana-zbiorcza-parametrow">Zmiana zbiorcza parametrów<a class="headerlink" href="#zmiana-zbiorcza-parametrow" title="Permanent link">&para;</a></h1>
+<p>Okno <strong>Zmiana zbiorcza parametrów</strong> zmienia jeden parametr w wielu obiektach modelu naraz: w zleceniach, operacjach, czasach operacji, wymaganiach zasobów dodatkowych, stanowiskach albo pracownikach. Zanim cokolwiek zapiszesz, podgląd pokazuje wartości stare i nowe.</p>
+<div class="admonition info">
+<p class="admonition-title">Nowość — wersja 2.2</p>
+<p>Jedno okno do zmiany parametru w wielu obiektach naraz — z podglądem przed zapisem i cofnięciem ostatniej zmiany. Po wersji 2.2: zasoby dodatkowe operacji, stanowiska, pracownicy, przyciski <strong>Zmień zbiorczo...</strong> nad tabelami i parametr <strong>Przepływ</strong>.</p>
+</div>
+<h2 id="jak-otworzyc-okno">Jak otworzyć okno<a class="headerlink" href="#jak-otworzyc-okno" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>gdzie</th>
+<th>co zrobić</th>
+<th>co okno ustawia samo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>menu <strong>Narzędzia</strong></td>
+<td><strong>Zmiana zbiorcza parametrów...</strong></td>
+<td>obiekt <strong>Zlecenia</strong>, parametr <strong>Termin dyrektywny</strong>, zakres <strong>wszystkie</strong></td>
+</tr>
+<tr>
+<td>przycisk <strong>Zmień zbiorczo...</strong> nad tabelą</td>
+<td>okno <strong>Procesy i zlecenia</strong> (zlecenia, lista operacji, zasoby dodatkowe operacji, czasy tj, Tpz, zachodzenie) albo <strong>System produkcyjny</strong> (stanowiska, pracownicy)</td>
+<td>obiekt i parametr kolumny z kursorem; zaznaczony blok kilku wierszy → zakres <strong>zaznaczone wiersze siatki</strong></td>
+</tr>
+<tr>
+<td>menu podręczne tabeli (prawy przycisk)</td>
+<td><strong>Zmień w kolumnie «…»...</strong></td>
+<td>obiekt i parametr kolumny pod kursorem, zakres = zaznaczony blok wierszy</td>
+</tr>
+</tbody>
+</table>
+<figure>
+  <img alt="Menu podręczne tabeli zleceń" src="../../img/menu-tabeli.png" />
+<br />
+<figcaption>Prawy przycisk na tabeli zleceń — pozycja Zmień w kolumnie «…»...</figcaption>
+</figure>
+<div class="admonition tip">
+<p class="admonition-title">Zaznaczanie wierszy</p>
+<p>Zakres <strong>zaznaczone wiersze siatki</strong> to jeden ciągły blok: przeciągnij myszą po wierszach albo kliknij pierwszy wiersz i z klawiszem <span class="keys"><kbd class="key-shift">Shift</kbd></span> ostatni. Zaznaczenia nieciągłego (<span class="keys"><kbd class="key-control">Ctrl</kbd></span> + kliknięcie) tabele nie obsługują — zmień wtedy po kolei kilka bloków albo użyj filtru <strong>tylko gdy:</strong>.</p>
+</div>
+<h2 id="obiekt-i-parametry">Obiekt i parametry<a class="headerlink" href="#obiekt-i-parametry" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>obiekt</th>
+<th>parametry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zlecenia</strong></td>
+<td>Status, Termin dyrektywny, Termin rozpoczęcia, Liczba sztuk, Sztuk w partii, Priorytet, Strategia, Przepływ, Grupa kryteriów</td>
+</tr>
+<tr>
+<td><strong>Operacje</strong></td>
+<td>Wywłaszczalna, Wznawialna, Min liczba zasobów, Maks liczba zasobów, Zamienność zasobów, Czas proporcjonalny, Relacja z następną</td>
+</tr>
+<tr>
+<td><strong>Czasy operacji</strong></td>
+<td>Czas jednostkowy tj, Czas przygotowawczo-zakończeniowy Tpz, Zachodzenie operacji %</td>
+</tr>
+<tr>
+<td><strong>Zasoby dod. operacji</strong></td>
+<td>Min zasobów dod., Maks zasobów dod., Inny czas trwania (-1 = jak zasób podstawowy), Zamienność zasobów dod., Czas proporcjonalny do liczby zasobów dod. — dla grupy wybranej w polu <strong>grupa zasobów dod.:</strong></td>
+</tr>
+<tr>
+<td><strong>Stanowiska</strong></td>
+<td>Kalendarz, Pojemność</td>
+</tr>
+<tr>
+<td><strong>Pracownicy</strong></td>
+<td>Kalendarz</td>
+</tr>
+</tbody>
+</table>
+<p>Czasy zmieniają się tylko tam, gdzie operacja już ma wariant na danym stanowisku. Zasoby dodatkowe — tylko w operacjach, które już wymagają wybranej grupy.</p>
+<p><strong>Przepływ</strong> zlecenia przyjmuje wartości <strong>Szeregowy</strong>, <strong>Niezależny</strong>, <strong>Szer.-Niezal.</strong> (jak w kolumnie tabeli zleceń); podgląd pokazuje je nazwami. Pozycja <strong>Zmiana przepływu</strong> w menu podręcznym tabeli zleceń zostaje i zmienia przepływ wszystkich zleceń naraz.</p>
+<h2 id="zakres">Zakres<a class="headerlink" href="#zakres" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>wszystkie</strong> — wszystkie obiekty wybranego rodzaju (dla operacji i czasów: we wszystkich procesach);</li>
+<li><strong>zaznaczone wiersze siatki</strong> — blok zaznaczony w tabeli, z której otwarto okno (przycisk albo menu podręczne);</li>
+<li><strong>bieżący proces</strong> — proces wybrany w oknie <strong>Procesy i zlecenia</strong>;</li>
+<li><strong>wybrane procesy:</strong> — procesy zaznaczone na liście;</li>
+<li>dodatkowo: <strong>tylko na stanowisku:</strong> (czasy operacji) i <strong>tylko gdy:</strong> <em>parametr</em> = <em>wartość</em> (filtr, np. Status = p).</li>
+</ul>
+<h2 id="dziaanie">Działanie<a class="headerlink" href="#dziaanie" title="Permanent link">&para;</a></h2>
+<p><strong>ustaw</strong>, <strong>dodaj</strong>, <strong>pomnóż</strong>, <strong>kolejno</strong> (od, co), <strong>losowo</strong> (od..do, liczby całkowite), <strong>wylicz</strong> — tylko termin dyrektywny: rozpoczęcie + k × najkrótsza suma czasów operacji. Parametry Tak / Nie, status, strategia, przepływ i kalendarz mają tylko <strong>ustaw</strong>.</p>
+<h2 id="podglad-zastosuj-cofnij">Podgląd, Zastosuj, Cofnij<a class="headerlink" href="#podglad-zastosuj-cofnij" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Podgląd</strong> odświeża się przy każdej zmianie ustawień: liczba obiektów w zakresie, do zmiany, bez zmian, pominiętych; pierwsze pozycje „stara → nowa”. Pozycja z niedozwoloną nową wartością jest pomijana z podaniem powodu (np. wartość mniejsza od 0, min większe od maks, więcej niż pracowników w grupie).</li>
+<li><strong>Zastosuj</strong> — najpierw zapisuje wpisy z tabel okien <strong>Procesy i zlecenia</strong> i <strong>System produkcyjny</strong>, potem zmienia model i odświeża tabele. Wynik („Zmieniono: n …”) pojawia się u dołu okna. Harmonogramy trzeba wygenerować ponownie — nic nie generuje się samo.</li>
+<li><strong>Cofnij ostatnią zmianę</strong> — przywraca wartości sprzed ostatniego <strong>Zastosuj</strong> (jeden krok; zostaje także po zamknięciu okna).</li>
+</ol>
+<p>Model zmieniony w tym oknie liczy się jako niezapisany — przy zamknięciu program zapyta o zapis (zob. <a href="../../pliki/">Pliki modelu</a>).</p>
+<p>Kafelek <strong>?</strong> w oknie pokazuje skrócony opis.</p>
+<h2 id="dawne-pozycje-menu-podrecznego">Dawne pozycje menu podręcznego<a class="headerlink" href="#dawne-pozycje-menu-podrecznego" title="Permanent link">&para;</a></h2>
+<p>W menu podręcznym tabeli zleceń zostały skróty <strong>Zmiana strategii</strong>, <strong>Zmiana statusów zleceń</strong> i <strong>Zmiana przepływu</strong>. Pozostałe dawne pozycje — <strong>Zmiana terminów dyrektywnych</strong>, <strong>Zmiana Grupy Kryteriów Oceny</strong>, <strong>Zmien we wszystkich operacjach</strong>, <strong>Zmien we wszystkich procesach</strong>, <strong>Zmiana relacji</strong> — zastępuje okno <strong>Zmiana zbiorcza parametrów</strong> (pozycja <strong>Zmień w kolumnie «…»...</strong> albo przycisk <strong>Zmień zbiorczo...</strong>); zakres <strong>wszystkie</strong> odpowiada dawnemu „we wszystkich procesach”.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Powrót do góry
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Stopka" >
+        
+          
+          <a href="../zlecenia/" class="md-footer__link md-footer__link--prev" aria-label="Poprzednia strona: Zlecenia">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Poprzednia strona
+              </span>
+              <div class="md-ellipsis">
+                Zlecenia
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../kryteria/" class="md-footer__link md-footer__link--next" aria-label="Następna strona: Kryteria oceny">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Następna strona
+              </span>
+              <div class="md-ellipsis">
+                Kryteria oceny
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2001–2026 KbRS
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.footer", "navigation.top", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

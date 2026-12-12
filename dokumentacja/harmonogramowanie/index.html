@@ -452,6 +452,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -539,6 +543,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -649,6 +659,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../dane/objasnienia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objaśnienia i pomoc w oknach
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../dane/kalendarze/" class="md-nav__link">
         
   
@@ -713,6 +751,34 @@
     
   
     Pracownicy i zasoby dodatkowe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dane/przerwy-zasobow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Przerwy i nadgodziny zasobów
   
 
     
@@ -817,6 +883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../dane/zmiana-zbiorcza/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zmiana zbiorcza parametrów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../dane/kryteria/" class="md-nav__link">
         
   
@@ -859,6 +953,8 @@
       
         
           
+        
+      
         
       
         
@@ -935,6 +1031,34 @@
     
   
     Generowanie harmonogramów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="kolejki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguły dyspozytorskie (kolejki)
   
 
     
@@ -1096,6 +1220,62 @@
     
   
     Pliki modelu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lekin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lekin — wymiana danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wymiana-xlsx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wymiana modelu przez XLSX
   
 
     
@@ -1327,12 +1507,16 @@
 <td>co najmniej jedna reguła (algorytm) układania zleceń; każda daje własne harmonogramy — lista niżej</td>
 </tr>
 <tr>
+<td><strong>Reguły dyspozytorskie (kolejki)</strong></td>
+<td>grupa reguł FCFS, SPT, LPT, EDD, WSPT, CR, MS i SST, w których maszyna sama wybiera następną operację z kolejki — zob. <a href="kolejki/">Reguły dyspozytorskie (kolejki)</a></td>
+</tr>
+<tr>
 <td><strong>Warianty operacji</strong></td>
 <td>grupa <strong>Wybór zasobu z równoległych</strong> — jak wybierać stanowisko spośród równoległych: według wcześniejszego czasu rozpoczęcia / zakończenia i wskaźnika (W), według wskaźnika (W), losowo, równomierne obciążenie, minimalna liczba zasobów, pozycja rankingowa w grupie; wzór wskaźnika — <strong>Obliczanie wskaźnika (W)</strong></td>
 </tr>
 <tr>
 <td><strong>Opcje harmonogramowania</strong></td>
-<td><strong>Planowanie z tpz</strong>, <strong>Planowanie zasobów ludzkich</strong>, <strong>Planowanie z kalendarzem</strong> — wyłączenie pomija przy szukaniu rozwiązań odpowiednio Tpz, zasoby ludzkie albo kalendarze</td>
+<td><strong>Planowanie z tpz</strong>, <strong>Planowanie zasobów ludzkich</strong>, <strong>Planowanie z kalendarzem</strong> — wyłączenie pomija przy szukaniu rozwiązań odpowiednio Tpz, zasoby ludzkie albo kalendarze; <strong>Planowanie z tpz</strong> jest też głównym przełącznikiem reguł dyspozytorskich — zob. <a href="kolejki/#przeacznik-planowanie-z-tpz">Reguły dyspozytorskie</a></td>
 </tr>
 <tr>
 <td><strong>Kolejność procesów równoległych</strong></td>
@@ -1342,7 +1526,7 @@
 </table>
 <p>Przycisk <strong>Harmonogramowanie</strong> w tym oknie uruchamia generowanie — zob. <a href="generowanie/">Generowanie harmonogramów</a>.</p>
 <h2 id="reguy-szeregowania">Reguły szeregowania<a class="headerlink" href="#reguy-szeregowania" title="Permanent link">&para;</a></h2>
-<p>Nazwy jak w oknie; każda zaznaczona reguła daje własne harmonogramy.</p>
+<p>Reguły z grupy <strong>Szeregowanie listowe (priorytety)</strong>. Nazwy jak w oknie; każda zaznaczona reguła daje własne harmonogramy.</p>
 <table>
 <thead>
 <tr>
@@ -1380,11 +1564,7 @@
 <td>losowa kolejność; liczba prób — <strong>liczba iteracji</strong></td>
 </tr>
 <tr>
-<td><strong>ANT Mrówkowy</strong></td>
-<td>algorytm mrówkowy</td>
-</tr>
-<tr>
-<td><strong>Op - równoległy, wg dostępnych operacji</strong></td>
+<td><strong>Op - wg najwcz. startu operacji</strong></td>
 <td>układanie według operacji dostępnych w danej chwili, zamiast całych zleceń po kolei</td>
 </tr>
 </tbody>

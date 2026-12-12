@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Generowanie harmonogramów w KbRS: uruchamianie, okno postępu i zakończenie poszukiwania przyciskiem Stop.">
+        <meta name="description" content="Generowanie harmonogramów w KbRS: uruchamianie, okno postępu i zakończenie poszukiwania.">
       
       
         <meta name="author" content="Krzysztof Kalinowski">
@@ -18,7 +18,7 @@
         <link rel="prev" href="../">
       
       
-        <link rel="next" href="../../wyniki/gantt/">
+        <link rel="next" href="../kolejki/">
       
       
         
@@ -452,6 +452,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -539,6 +543,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -649,6 +659,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../dane/objasnienia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objaśnienia i pomoc w oknach
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../dane/kalendarze/" class="md-nav__link">
         
   
@@ -713,6 +751,34 @@
     
   
     Pracownicy i zasoby dodatkowe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dane/przerwy-zasobow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Przerwy i nadgodziny zasobów
   
 
     
@@ -817,6 +883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../dane/zmiana-zbiorcza/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zmiana zbiorcza parametrów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../dane/kryteria/" class="md-nav__link">
         
   
@@ -859,6 +953,8 @@
       
         
           
+        
+      
         
       
         
@@ -997,10 +1093,49 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#zakonczenie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zakończenie generowania
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kolejki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguły dyspozytorskie (kolejki)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1154,6 +1289,62 @@
     
   
     Pliki modelu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lekin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lekin — wymiana danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../wymiana-xlsx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wymiana modelu przez XLSX
   
 
     
@@ -1348,6 +1539,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#zakonczenie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zakończenie generowania
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1397,15 +1599,23 @@
 <li>czas obliczeń,</li>
 <li>średnia i bieżąca liczba harmonogramów na sekundę,</li>
 <li>nazwa reguły, według której program teraz tworzy harmonogramy,</li>
-<li>wykres najlepszych harmonogramów i ich ocen,</li>
-<li>wykres ocen bieżących harmonogramów z chwilami, w których znaleziono najlepszy i najgorszy.</li>
+<li>wykres ocen najlepszych harmonogramów — słupki w kolorach opisanych pod wykresem (niebieski — reguły A1–A10, czerwony — algorytm losowy A12, zielony — najlepsze rozwiązanie wg A12, żółty — to samo rozwiązanie, bordowy — inne rozwiązanie z taką samą oceną); oś pionowa z zapasem pod najgorszą oceną, więc widać wszystkie słupki,</li>
+<li>wykres <strong>przebieg algorytmu losowego (A12)</strong> — punkty: oceny kolejnych wyników (ostatnie 2000), linie: <strong>najlepszy dotąd</strong> i <strong>najgorszy dotąd</strong>; oś pozioma — kolejny wynik algorytmu losowego, oś pionowa — ocena (większa jest lepsza); przy następnym generowaniu wykres zaczyna od początku.</li>
 </ul>
 <figure>
   <img alt="Okno postępu" src="../../img/v2020/generowanie-postep.jpeg" />
 <br />
 <figcaption>Przebieg harmonogramowania</figcaption>
 </figure>
-<p><strong>Stop</strong> kończy poszukiwanie — konieczne, gdy nie ustalono warunku zakończenia. Znalezione harmonogramy zostają.</p>
+<h2 id="zakonczenie">Zakończenie generowania<a class="headerlink" href="#zakonczenie" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Nowość w wersji 2.2</p>
+</div>
+<ul>
+<li><strong>Następny algorytm</strong> — program dokończy bieżący harmonogram i przejdzie do następnego algorytmu.</li>
+<li><strong>Zakończ wszystko</strong>, klawisz <span class="keys"><kbd class="key-escape">Esc</kbd></span> albo zamknięcie okna — pytanie, co zrobić: <strong>Dokończ bieżący harmonogram i zakończ</strong>, <strong>Przerwij natychmiast</strong> albo <strong>Licz dalej</strong>. Przerwany, niepełny harmonogram jest domyślnie usuwany; przy algorytmie, który tworzy jeden harmonogram, można go zostawić do przejrzenia — trafia na koniec listy z nazwą zaczynającą się od <strong>PRZERWANY</strong>.</li>
+</ul>
+<p>Zakończenie jest konieczne, gdy nie ustalono warunku zakończenia. Znalezione pełne harmonogramy zostają.</p>
 
 
 
@@ -1461,13 +1671,13 @@
         
         
           
-          <a href="../../wyniki/gantt/" class="md-footer__link md-footer__link--next" aria-label="Następna strona: Wykres Gantta">
+          <a href="../kolejki/" class="md-footer__link md-footer__link--next" aria-label="Następna strona: Reguły dyspozytorskie (kolejki)">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Następna strona
               </span>
               <div class="md-ellipsis">
-                Wykres Gantta
+                Reguły dyspozytorskie (kolejki)
               </div>
             </div>
             <div class="md-footer__button md-icon">

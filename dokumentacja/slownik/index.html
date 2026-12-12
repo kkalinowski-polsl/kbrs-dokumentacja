@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://kbrs.pl/dokumentacja/slownik/">
       
       
-        <link rel="prev" href="../pliki/">
+        <link rel="prev" href="../wymiana-xlsx/">
       
       
         <link rel="next" href="../problemy/">
@@ -452,6 +452,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -539,6 +543,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -649,6 +659,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../dane/objasnienia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objaśnienia i pomoc w oknach
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../dane/kalendarze/" class="md-nav__link">
         
   
@@ -713,6 +751,34 @@
     
   
     Pracownicy i zasoby dodatkowe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dane/przerwy-zasobow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Przerwy i nadgodziny zasobów
   
 
     
@@ -817,6 +883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../dane/zmiana-zbiorcza/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zmiana zbiorcza parametrów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../dane/kryteria/" class="md-nav__link">
         
   
@@ -857,6 +951,8 @@
       
         
           
+        
+      
         
       
         
@@ -933,6 +1029,34 @@
     
   
     Generowanie harmonogramów
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../harmonogramowanie/kolejki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguły dyspozytorskie (kolejki)
   
 
     
@@ -1094,6 +1218,62 @@
     
   
     Pliki modelu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lekin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lekin — wymiana danych
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wymiana-xlsx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wymiana modelu przez XLSX
   
 
     
@@ -1311,14 +1491,24 @@
 <dd>System, w którym każdy proces ma własną kolejność stanowisk.</dd>
 <dt><strong>Kalendarz pracy</strong></dt>
 <dd>Okresy dostępności i przerw przypisane do zasobu. Zob. <a href="../dane/kalendarze/">Kalendarze</a>.</dd>
+<dt><strong>Kolejka (na maszynie)</strong></dt>
+<dd>Operacje czekające na maszynę w kolejności, w jakiej maszyna je wykona. Algorytmy kolejkowe układają harmonogram, prowadząc kolejkę przy każdej maszynie. Zob. <a href="../harmonogramowanie/kolejki/">Reguły dyspozytorskie</a>.</dd>
 <dt><strong>Partia</strong></dt>
 <dd>Część zlecenia przekazywana razem między operacjami. Zob. <strong>Seria</strong>.</dd>
+<dt><strong>Plik <code>.seq</code> (Lekin)</strong></dt>
+<dd>Plik programu Lekin z kolejnością operacji na maszynach, czyli z harmonogramem. Zob. <a href="../lekin/">Lekin</a>.</dd>
 <dt><strong>Pojemność stanowiska</strong></dt>
 <dd>Ile operacji stanowisko może wykonywać jednocześnie.</dd>
+<dt><strong>Przezbrojenie zależne od kolejności (macierz Tpz)</strong></dt>
+<dd>Czas przygotowania maszyny, który zależy od tego, co maszyna robiła poprzednio. Opisuje go macierz: wiersz — status poprzedniej operacji, kolumna — status następnej. Działa tylko w algorytmach kolejkowych.</dd>
+<dt><strong>Reguła dyspozytorska</strong></dt>
+<dd>Prosta zasada, według której wolna maszyna wybiera następną operację z kolejki, np. najkrótszą (SPT) albo o najwcześniejszym terminie (EDD). Zob. <a href="../harmonogramowanie/kolejki/">Reguły dyspozytorskie</a>.</dd>
 <dt><strong>Seria</strong></dt>
 <dd>Liczba sztuk w zleceniu.</dd>
 <dt><strong>Stanowiska równoległe</strong></dt>
 <dd>Stanowiska, na których można wykonać tę samą operację — program wybiera jedno z nich (wariant operacji).</dd>
+<dt><strong>Status (Tpz)</strong></dt>
+<dd>Nazwa stanu maszyny lub operacji (np. moduł, kolor, materiał), między którymi liczy się przezbrojenie z macierzy Tpz.</dd>
 <dt><strong>Termin dyrektywny</strong></dt>
 <dd>Termin, do którego zlecenie powinno być zakończone.</dd>
 <dt><strong>Tj — czas jednostkowy</strong></dt>
@@ -1374,7 +1564,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Stopka" >
         
           
-          <a href="../pliki/" class="md-footer__link md-footer__link--prev" aria-label="Poprzednia strona: Pliki modelu">
+          <a href="../wymiana-xlsx/" class="md-footer__link md-footer__link--prev" aria-label="Poprzednia strona: Wymiana modelu przez XLSX">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1384,7 +1574,7 @@
                 Poprzednia strona
               </span>
               <div class="md-ellipsis">
-                Pliki modelu
+                Wymiana modelu przez XLSX
               </div>
             </div>
           </a>
