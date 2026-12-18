@@ -66,7 +66,8 @@
    Rozmiary pisma w px jak na kbrs.pl (Material skaluje rem na dużych ekranach).
    ------------------------------------------------------------------ */
 :root {
-  --kbrs-naglowek-wys: 3rem;
+  /* 77 px razem z linią: 16 + przycisk 44 + 16 + 1 (pomiar kbrs.pl, 18.12) */
+  --kbrs-naglowek-wys: 77px;
 }
 
 /* Nagłówek: biały, linia dolna 1 px */
@@ -75,8 +76,13 @@
   color: var(--kbrs-granat);
   border-bottom: 1px solid var(--kbrs-linie);
 }
+/* linia zamiast cienia pod nagłówkiem — także na telefonie */
+.md-header.kbrs-naglowek,
+.md-header.kbrs-naglowek[data-md-state="shadow"] {
+  box-shadow: none;
+}
 .kbrs-naglowek .md-header__inner {
-  height: var(--kbrs-naglowek-wys);
+  height: calc(var(--kbrs-naglowek-wys) - 1px);
   padding: 0 .6rem;
 }
 .kbrs-naglowek .md-header__button {
@@ -109,7 +115,7 @@
 .kbrs-menu {
   display: none;
   flex-shrink: 0;
-  margin: 0 0 0 40px;
+  margin: 0 24px 0 auto;
   padding: 0;
   list-style: none;
   gap: 14px;
@@ -138,9 +144,16 @@
   .kbrs-menu {
     display: flex;
   }
+  /* menu stoi tuż przed „Pobierz”: wolne miejsce jest po lewej od menu */
+  .kbrs-menu ~ a.kbrs-pobierz {
+    margin-left: 0;
+  }
   /* rozwinięta wyszukiwarka zajmuje miejsce menu */
   [data-md-toggle="search"]:checked ~ .md-header .kbrs-menu {
     display: none;
+  }
+  [data-md-toggle="search"]:checked ~ .md-header a.kbrs-pobierz {
+    margin-left: auto;
   }
 }
 @media screen and (min-width: 76.25em) {
@@ -152,12 +165,15 @@
 /* Przycisk „Pobierz” — widoczny przy każdej szerokości, przed wyszukiwarką */
 a.kbrs-pobierz {
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
   margin: 0 8px 0 auto;
-  padding: 8px 16px;
+  padding: 0 16px;
   border-radius: 6px;
   background-color: var(--kbrs-link);
   color: #fff;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 600;
   line-height: 1.25;
   white-space: nowrap;
@@ -237,7 +253,7 @@ a.kbrs-pobierz:focus {
   top: var(--kbrs-naglowek-wys);
 }
 .md-typeset :target {
-  --md-scroll-margin: 4.2rem;
+  --md-scroll-margin: calc(var(--kbrs-naglowek-wys) + 1.2rem);
 }
 
 /* Zakładki Dokumentacji — drugi poziom na jasnym tle */
@@ -267,4 +283,37 @@ a.kbrs-pobierz:focus {
 }
 .md-footer-meta.md-typeset .kbrs-stopka a:hover {
   color: var(--kbrs-tlo-sekcji);
+}
+
+/* Nagłówki treści jak na kbrs.pl: H1, H2 — 700, H3 — 600, granat; rozmiary wg skali Material */
+.md-typeset h1 {
+  color: var(--kbrs-granat);
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+.md-typeset h2 {
+  color: var(--kbrs-granat);
+  font-weight: 700;
+}
+.md-typeset h3 {
+  color: var(--kbrs-granat);
+  font-weight: 600;
+}
+
+/* Ikony kafelków strony startowej: własne, liniowe SVG 24 × 24, kreska 1,75 px,
+   zaokrąglone końce, kolor #3B6E9E (wytyczne strony kbrs.pl, sekcja 7) */
+.md-typeset .kbrs-ikona {
+  display: inline-flex;
+  margin-right: .4rem;
+  vertical-align: middle;
+}
+.md-typeset .kbrs-ikona svg {
+  display: block;
+  width: 1.7rem;
+  height: 1.7rem;
+  fill: none;
+  stroke: var(--kbrs-link);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
