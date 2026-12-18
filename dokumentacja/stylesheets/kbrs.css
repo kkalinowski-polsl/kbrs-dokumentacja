@@ -59,3 +59,212 @@
   border-left: 4px solid var(--md-primary-fg-color);
   padding-left: .5rem;
 }
+
+/* ------------------------------------------------------------------
+   Nagłówek, zakładki i stopka w układzie kbrs.pl (PR-W247, 18.12.2026)
+   Szablony: nadpisania/partials/header.html, nav.html, copyright.html.
+   Rozmiary pisma w px jak na kbrs.pl (Material skaluje rem na dużych ekranach).
+   ------------------------------------------------------------------ */
+:root {
+  --kbrs-naglowek-wys: 3rem;
+}
+
+/* Nagłówek: biały, linia dolna 1 px */
+.md-header.kbrs-naglowek {
+  background-color: #fff;
+  color: var(--kbrs-granat);
+  border-bottom: 1px solid var(--kbrs-linie);
+}
+.kbrs-naglowek .md-header__inner {
+  height: var(--kbrs-naglowek-wys);
+  padding: 0 .6rem;
+}
+.kbrs-naglowek .md-header__button {
+  color: var(--kbrs-granat);
+}
+
+/* Logo: ikonka 32 px + „KbRS” 24 px 700 → kbrs.pl */
+.kbrs-logo {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  color: var(--kbrs-granat);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+.kbrs-logo:hover,
+.kbrs-logo:focus {
+  color: var(--kbrs-granat);
+}
+.kbrs-logo img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+/* Menu strony: 17 px 500; „Dokumentacja” bieżąca — podkreślenie 2 px */
+.kbrs-menu {
+  display: none;
+  flex-shrink: 0;
+  margin: 0 0 0 40px;
+  padding: 0;
+  list-style: none;
+  gap: 14px;
+}
+.kbrs-menu li {
+  margin: 0;
+}
+.kbrs-menu a {
+  display: block;
+  padding: 6px 2px;
+  color: var(--kbrs-granat);
+  font-size: 17px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.kbrs-menu a:hover,
+.kbrs-menu a:focus {
+  color: var(--kbrs-link);
+}
+.kbrs-menu a.kbrs-menu__biezaca {
+  border-bottom-color: var(--kbrs-granat);
+}
+@media screen and (min-width: 64em) {
+  .kbrs-menu {
+    display: flex;
+  }
+  /* rozwinięta wyszukiwarka zajmuje miejsce menu */
+  [data-md-toggle="search"]:checked ~ .md-header .kbrs-menu {
+    display: none;
+  }
+}
+@media screen and (min-width: 76.25em) {
+  .kbrs-menu {
+    gap: 24px;
+  }
+}
+
+/* Przycisk „Pobierz” — widoczny przy każdej szerokości, przed wyszukiwarką */
+a.kbrs-pobierz {
+  flex-shrink: 0;
+  margin: 0 8px 0 auto;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: var(--kbrs-link);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-decoration: none;
+}
+a.kbrs-pobierz:hover,
+a.kbrs-pobierz:focus {
+  background-color: var(--kbrs-granat);
+  color: #fff;
+}
+
+/* Wyszukiwarka Material na białym tle: od 60em ikona, po kliknięciu pole */
+.kbrs-naglowek .md-search__input + .md-search__icon {
+  color: var(--kbrs-granat);
+}
+@media screen and (min-width: 60em) {
+  .kbrs-naglowek .md-search__inner {
+    width: 2.4rem;
+  }
+  .kbrs-naglowek .md-search__form {
+    background-color: transparent;
+    border-radius: 6px;
+  }
+  .kbrs-naglowek .md-search__form:hover {
+    background-color: var(--kbrs-tlo-sekcji);
+  }
+  .kbrs-naglowek .md-search__input {
+    background-color: transparent;
+    color: var(--kbrs-tekst);
+    cursor: pointer;
+  }
+  .kbrs-naglowek .md-search__input::placeholder {
+    color: transparent;
+  }
+  .kbrs-naglowek .md-search__icon[for="__search"] {
+    left: .6rem;
+  }
+  [data-md-toggle="search"]:checked ~ .kbrs-naglowek .md-search__form {
+    background-color: #fff;
+    border: 1px solid var(--kbrs-linie);
+  }
+  [data-md-toggle="search"]:checked ~ .kbrs-naglowek .md-search__input {
+    cursor: text;
+  }
+}
+
+/* Szuflada (☰) na końcu nagłówka, jak na kbrs.pl; od 76.25em jej nie ma (Material) */
+.kbrs-naglowek .kbrs-szuflada {
+  margin-right: 0;
+}
+
+/* Menu strony w szufladzie — tylko poniżej 1024 px (wyżej jest w nagłówku) */
+.md-nav--primary .kbrs-menu-szuflada {
+  flex: 0 0 auto;
+  margin-bottom: .4rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--kbrs-linie);
+}
+.kbrs-menu-szuflada .md-nav__link {
+  color: var(--kbrs-granat);
+  font-weight: 500;
+}
+.kbrs-menu-szuflada .kbrs-menu__biezaca {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+@media screen and (min-width: 64em) {
+  .md-nav--primary .kbrs-menu-szuflada {
+    display: none;
+  }
+}
+
+/* Wysokość nagłówka: przyklejone paski boczne i kotwice pod nagłówkiem */
+.md-sidebar {
+  top: var(--kbrs-naglowek-wys);
+}
+.md-typeset :target {
+  --md-scroll-margin: 4.2rem;
+}
+
+/* Zakładki Dokumentacji — drugi poziom na jasnym tle */
+.md-tabs {
+  background-color: var(--kbrs-tlo-sekcji);
+  color: var(--kbrs-granat);
+  border-bottom: 1px solid var(--kbrs-linie);
+}
+.md-tabs__link {
+  opacity: .8;
+}
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 600;
+}
+
+/* Stopka: wiersz odnośników kbrs.pl nad „© …” */
+.kbrs-stopka {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.2rem;
+  margin-bottom: .4rem;
+}
+.md-footer-meta.md-typeset .kbrs-stopka a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.md-footer-meta.md-typeset .kbrs-stopka a:hover {
+  color: var(--kbrs-tlo-sekcji);
+}
